@@ -14,9 +14,17 @@
   ],
   "license": "MIT",
   "author": "Jaydip Patel",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jaydippatel83/cfgsentry.git"
+  },
+  "homepage": "https://github.com/jaydippatel83/cfgsentry#readme",
+  "bugs": {
+    "url": "https://github.com/jaydippatel83/cfgsentry/issues"
+  },
   "type": "module",
   "bin": {
-    "cfgsentry": "./dist/cli.js"
+    "cfgsentry": "dist/cli.js"
   },
   "exports": {
     ".": {
