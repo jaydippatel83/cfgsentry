@@ -1,0 +1,45 @@
+{
+  "name": "cfgsentry",
+  "version": "0.1.0",
+  "description": "Scan your own config files for hidden malware: off-screen code, obfuscation, eval, child_process, network loaders and sneaky install scripts.",
+  "keywords": [
+    "security",
+    "malware",
+    "supply-chain",
+    "config",
+    "scanner",
+    "pre-commit",
+    "next.config",
+    "lint"
+  ],
+  "license": "MIT",
+  "author": "Jaydip Patel",
+  "type": "module",
+  "bin": {
+    "cfgsentry": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup && tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsup": "^9.0.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
